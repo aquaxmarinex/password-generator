@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background: #0c010f;
+    color: #fffafa;
+    font-family: "JetBrains Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+
+.container {
+    margin-top: 15vh;
+    padding: 25px;
+}
+
+span {
+    color: #06f16c;
+    display: flex;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 0;
+}
+
+.tag-line {
+    margin: 5px;
+    color: #d5cccc;
+}
+
+button {
+    margin: 50px 0;
+    padding: 8px 15px;
+    color: white;
+    background: #06f16c;
+    border: none;
+    font-size: 15px;
+    border-radius: 3px;
+}
+
+.divider {
+    border: 1px solid gainsboro;
+}
+
+.pass-container {
+    margin: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+   
+}
+
+.password {
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+    width: 180px;
+    height: 24px;
+    background: #1e0525;
+    color: #06f16c;
+}
